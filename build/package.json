@@ -1,0 +1,13 @@
+{
+  "name": "screeps-bot",
+  "private": true,
+  "scripts": {
+    "watch": "node ../node_modules/typescript/bin/tsc -p . -w",
+    "build": "node ../node_modules/typescript/bin/tsc -p . && node flatten.js"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.3",
+    "@types/screeps": "^3.3.0",
+    "typescript": "^5.0.0"
+  }
+}
